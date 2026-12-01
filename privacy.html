@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>kura プライバシーポリシー</title>
+  <!-- kura（古物商の台帳アプリ）の Google 連携についての説明。Google の OAuth 同意画面の
+       「プライバシーポリシーのリンク」に登録するページ。配色は kura（ペーパー＋藍）に合わせる。 -->
+  <style>
+    :root {
+      --bg: #f5f4f1; --surface: #fbfaf7; --ink: #2a2b2e; --dim: #83868c;
+      --line: #e4e3de; --primary: #26364f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
+      font-size: 15px; line-height: 1.8; word-break: auto-phrase;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+    header { margin-bottom: 28px; }
+    .app { font-size: 13px; color: var(--dim); letter-spacing: .04em; }
+    h1 { margin: 2px 0 0; font-size: 26px; line-height: 1.4; color: var(--primary); text-wrap: balance; }
+    section {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+      padding: 18px 22px; margin-bottom: 12px;
+    }
+    h2 { margin: 0 0 6px; font-size: 18px; line-height: 1.5; color: var(--primary); }
+    p, ul { margin: 0; }
+    ul { padding-left: 1.2em; margin-bottom: 6px; }
+    li + li { margin-top: 2px; }
+    a { color: var(--primary); }
+    .date { margin-top: 20px; font-size: 13px; color: var(--dim); font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="app">kura</div>
+    <h1>プライバシーポリシー</h1>
+  </header>
+
+  <section>
+    <h2>kura について</h2>
+    <p>kura は、古物商の台帳・在庫・売上を管理するパソコン用のアプリです。記録はすべて、使う方のパソコンの中に保存されます。</p>
+  </section>
+
+  <section>
+    <h2>Google のデータの使い方</h2>
+    <p>「スマホ閲覧」を使う時だけ、使う方ご自身の Google アカウントで Google ドライブに接続します。求める権限は「kura が作ったファイルだけを読み書きする」ものです。ドライブにある他のファイルを読んだり変えたりすることはありません。</p>
+  </section>
+
+  <section>
+    <h2>ドライブへ送るもの</h2>
+    <ul>
+      <li>販売中の商品の管理番号・ブランド・品名・仕入れ値・仕入れ日</li>
+      <li>今月の売却数と売上、販売中の件数</li>
+    </ul>
+    <p>これらを閲覧用パスフレーズで暗号化してから、使う方ご自身のドライブへ置きます。売主・買主の氏名・住所などの個人情報は送りません。</p>
+  </section>
+
+  <section>
+    <h2>第三者への提供</h2>
+    <p>kura は、受け取った情報を開発者や他のサーバーへ送らず、第三者にも渡しません。広告や利用状況の解析も行いません。Google API から受け取った情報の扱いは、限定使用の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API サービスのユーザーデータに関するポリシー</a>に従います。</p>
+  </section>
+
+  <section>
+    <h2>接続情報の保管と取り消し</h2>
+    <p>Google への接続情報は、パソコンの保護された保存場所（Windows の保護機能）に置きます。kura の設定の「解除」で消せるほか、<a href="https://myaccount.google.com/permissions" rel="noopener">Google アカウントの「サードパーティのアクセス」</a>からいつでも取り消せます。</p>
+  </section>
+
+  <section>
+    <h2>スマホの閲覧ページ</h2>
+    <p>このサイト（kura.tas9.net）は、ドライブの暗号化ファイルを読み込み、スマホの中で復号して表示するだけのページです。ファイルの場所とパスフレーズはそのスマホのブラウザに保存され、外へは送りません。</p>
+  </section>
+
+  <section>
+    <h2>お問い合わせ</h2>
+    <p>Google の許可画面に表示されるサポートメール（このアプリを設定した運用者）へお問い合わせください。</p>
+  </section>
+
+  <p class="date">制定 2026-12-01</p>
+</main>
+</body>
+</html>
